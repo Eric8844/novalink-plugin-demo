@@ -1,9 +1,9 @@
 [plugin]
-id = "demo.normal"
-name = "示例：正常插件"
+id = "demo.market"
+name = "示例：商店插件"
 version = "1.0.0"
 author = "NovaLink"
-description = "同时演示钩子、界面挂载与服务：往启动参数里加一条 JVM 参数、在主页插入卡片与按钮、提供 greeting 服务。"
+description = "从插件商店一键装进来的示例：往启动参数里加一条 JVM 参数、在主页插入一张卡片与一行页脚、再提供一个 greeting 服务。"
 
 [extensions]
 hooks = ["app.routeChanged", "kernel.launchArgs"]
